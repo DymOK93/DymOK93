@@ -1,7 +1,7 @@
 ![Github stats](https://github-readme-stats.vercel.app/api?username=DymOK93&theme=cobalt&show_icons=true&count_private=true)
 
 ## About
-I’m post-graduate student of BMSTU, currently working on ~~KTL - CRT & STL-like library for Windows Kernel Driver development with modern C++~~ my graduation work
+I’m currently working on research and refinement of automotive head units for GWM (Haval, Ora, Tank) vehicles.
 
 ![Profile views](https://gpvc.arturio.dev/DymOK93)
 
